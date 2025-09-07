@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: min(calc(14px + 1vw), 27px);
+}
+
+.page-container{
+    height: 100vh;
+    background-color: #011F3F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.error{
+    background-color: red;
+}
+
+h1{
+    font-family: VT323, monospace;
+    font-size: 3rem;
+    text-align: center;
+    color: #FEF2BF;  
+    margin-bottom: min(11vh, 110px); 
+    padding: 0 1rem;
+}
+
+.buttons-container{
+    height: 14rem;
+    aspect-ratio: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1.4rem;
+}
+
+.buttons-container > *{
+    border: 0.3rem solid #000;
+    border-radius: 0.8rem;
+    transition: 200ms;
+}
+
+.buttons-container > *:hover{
+    opacity: 0.8;
+    box-shadow: 0 0 2px 2px #FEF2BF22;
+}
+
+.green{
+    background-color: green;
+}
+
+.red{
+    background-color: red;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.clicked{
+    opacity: 0.5 !important;
+    scale: 0.97;
+}
